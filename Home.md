@@ -82,7 +82,7 @@ Inbound endpoint that takes the message. Returns and removes the head of the que
 
 ### Peek All Listener
 
-Peek inbound endpoint for **ALL** queues. Any message that was put on any of the queues configured with this connector, will trigger this listener.
+Peek inbound endpoint for **ALL** queues. Any message that was put on any of the queues configured with this connector, will trigger this listener. The result is a Map, key will be the name of the queue, the value will be the head of each queue.
 
 ```xml
 <fifo-queue:peek-all-listener config-ref="fifoQueueConnector" />
@@ -90,7 +90,7 @@ Peek inbound endpoint for **ALL** queues. Any message that was put on any of the
 
 ### Take All Listener
 
-Take inbound endpoint for **ALL** queues.Any message that was put on any of the queues configured with this connector, will trigger this listener.
+Take inbound endpoint for **ALL** queues.Any message that was put on any of the queues configured with this connector, will trigger this listener. The result is a Map, key will be the name of the queue, the value will be the head of each queue.
 
 ```xml
 <fifo-queue:take-all-listener config-ref="fifoQueueConnector" />
