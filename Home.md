@@ -95,3 +95,18 @@ Take inbound endpoint for **ALL** queues.Any message that was put on any of the 
 ```xml
 <fifo-queue:take-all-listener config-ref="fifoQueueConnector" />
 ```
+
+### Drain
+
+Take all elements of a particular queue. The result is a list of messages in the same order as the messages were put on the queue.
+
+```xml
+<fifo-queue:drain queue="queue1" config-ref="fifoQueueConnector" />
+```
+### Drain All
+
+Take all elements of all queues. The result is a Map of Lists. Each list will be all elements of 1 queue in the same order as the messages were put on the queue. The key of the Map is the name of the queue.
+
+```xml
+<fifo-queue:drain-all />
+```
