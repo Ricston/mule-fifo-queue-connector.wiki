@@ -72,7 +72,7 @@ Inbound endpoint that peeks the message. Returns the head of the queue but does 
 ```xml
 <fifo-queue:peek-listener queue="queue1" config-ref="fifoQueueConnector"/>
 ```
- ### Take Listener
+### Take Listener
 
 Inbound endpoint that takes the message. Returns and removes the head of the queue.
 
@@ -88,7 +88,7 @@ Peek inbound endpoint for **ALL** queues. Any message that was put on any of the
 <fifo-queue:peek-all-listener config-ref="fifoQueueConnector" />
 ```
 
-### Take ALL Listener
+### Take All Listener
 
 Take inbound endpoint for **ALL** queues.Any message that was put on any of the queues configured with this connector, will trigger this listener.
 
